@@ -1,20 +1,20 @@
 {
-  "name": "amazon_braket_sdk",
-  "package": "amazon-braket-sdk",
-  "version": "1.0.0",
-  "title": "مكتبة amazon_braket_sdk — مكتبة braket للغة APL للغة APL",
-  "description": "مكتبة braket للغة APL. كلمات عربية للغة APL تلف حزمة braket.",
-  "entry": "amazon_braket_sdk_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "amazon-braket-sdk"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "amazon_braket_sdk"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-amazon_braket_sdk"
+ "name": "amazon_braket_sdk",
+ "package": "amazon-braket-sdk",
+ "version": "1.0.0",
+ "title": "مكتبة amazon_braket_sdk للغة APL",
+ "description": "مكتبة braket للغة APL. كلمات عربية للغة APL تلف حزمة braket.",
+ "entry": "amazon_braket_sdk_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "amazon-braket-sdk"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "amazon_braket_sdk"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-amazon_braket_sdk"
 }
